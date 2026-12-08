@@ -3,7 +3,7 @@ module github.com/stolostron/insights-metrics
 go 1.27.0
 
 require (
-	github.com/openshift/api v0.0.0-20261123012947-9ac77f18ba5d
+	github.com/openshift/api v0.0.0-20261207105703-485a6b53d986
 	github.com/openshift/controller-runtime-common v0.0.0-20260213175913-767fef058eca
 	github.com/prometheus/client_golang v1.25.0
 	k8s.io/api v0.37.2
